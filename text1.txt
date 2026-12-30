@@ -2,8 +2,10 @@ git 연습문서
 두번째 수정사항
 세번째 수정사항
 네번째 
-다섯번째 수정사항
+다섯번째 수정사항  
 여섯번째
 7번째 수정
 newworld
 main again
+test 
+test 2
